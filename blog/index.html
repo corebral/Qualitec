@@ -1,0 +1,102 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog QualitecBLU | Assist&ecirc;ncia T&eacute;cnica em Blumenau</title>
+  <meta name="description" content="Conte&uacute;dos da QualitecBLU sobre assist&ecirc;ncia t&eacute;cnica, pe&ccedil;as originais, avalia&ccedil;&atilde;o de equipamentos e marcas autorizadas em Blumenau.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/jpeg" href="../Favicon%20Qualitec.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#111111; --muted:#615d56; --line:#ded7cb; --paper:#f4f0e8; --amber:#f39a16; --amber-dark:#c97506; --green:#25d366; --charcoal:#1b1b18; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:"DM Sans", system-ui, sans-serif; line-height:1.58; }
+    img { max-width:100%; display:block; }
+    a { color:inherit; }
+    .container { width:min(1160px, calc(100% - 32px)); margin:0 auto; }
+    .topbar { display:flex; justify-content:space-between; gap:16px; padding:10px 18px; color:rgba(255,255,255,.86); background:#111; font-size:13px; }
+    .topbar a { color:#fff; text-decoration:none; }
+    header { position:sticky; top:0; z-index:10; border-bottom:1px solid rgba(222,215,203,.8); background:rgba(244,240,232,.94); backdrop-filter:blur(16px); }
+    .nav { min-height:74px; display:flex; align-items:center; justify-content:space-between; gap:22px; }
+    .brand-logo { width:170px; max-height:46px; object-fit:contain; }
+    .nav-links { display:flex; align-items:center; gap:24px; font-weight:700; font-size:14px; }
+    .nav-links a { color:var(--muted); text-decoration:none; }
+    .nav-links a:hover, .nav-links .is-active { color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border-radius:8px; border:0; background:var(--green); color:#fff !important; font-weight:800; text-decoration:none; box-shadow:0 18px 34px rgba(37,211,102,.22); white-space:nowrap; }
+    .eyebrow { display:flex; align-items:center; gap:10px; margin:0 0 18px; color:var(--amber); font-size:12px; font-weight:800; letter-spacing:0; text-transform:uppercase; }
+    .eyebrow::before { content:""; width:28px; height:2px; background:currentColor; }
+    h1,h2,h3 { margin:0; letter-spacing:0; line-height:.98; }
+    h1,h2 { font-family:"Syne", "DM Sans", sans-serif; }
+    h1 em,h2 em { color:var(--amber); font-style:normal; }
+    section { padding:78px 0; }
+    .section-head { display:grid; grid-template-columns:minmax(0,1fr) minmax(280px,420px); gap:40px; align-items:end; margin-bottom:34px; }
+    .section-title { font-size:clamp(38px, 5vw, 68px); color:var(--ink); }
+    .section-copy { margin:0; color:var(--muted); font-size:18px; }
+    .hero { position:relative; min-height:520px; display:grid; align-items:end; overflow:hidden; color:#fff; background:#111; }
+    .hero::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(17,17,17,.9), rgba(17,17,17,.62) 46%, rgba(17,17,17,.22)), url("../assets/qualitec-bancada.webp") center / cover; transform:scale(1.03); }
+    .hero-content { position:relative; z-index:1; padding:92px 0 70px; max-width:840px; }
+    .hero h1 { font-size:clamp(48px, 8vw, 96px); max-width:840px; }
+    .hero p { max-width:650px; margin:22px 0 0; color:rgba(255,255,255,.82); font-size:19px; }
+    .blog-grid { display:grid; grid-template-columns:minmax(0, 390px); gap:18px; }
+    .post-card { min-height:100%; overflow:hidden; border:1px solid var(--line); border-radius:8px; background:rgba(255,255,255,.78); text-decoration:none; transition:transform .2s ease, border-color .2s ease, background .2s ease; }
+    .post-card:hover { transform:translateY(-3px); border-color:rgba(243,154,22,.55); background:#fff; }
+    .post-media { aspect-ratio:16 / 10; background:#ddd; overflow:hidden; }
+    .post-media img { width:100%; height:100%; object-fit:cover; }
+    .post-body { padding:22px; }
+    .post-meta { display:flex; flex-wrap:wrap; gap:8px 12px; color:var(--amber-dark); font-size:12px; font-weight:800; text-transform:uppercase; margin-bottom:12px; }
+    .post-card h3 { font-size:24px; line-height:1.08; margin-bottom:12px; }
+    .post-card p { margin:0; color:var(--muted); }
+    .featured-band { background:var(--charcoal); color:#fff; }
+    .featured-layout { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr); gap:42px; align-items:center; }
+    .featured-layout img { width:100%; aspect-ratio:4 / 3; object-fit:cover; border-radius:8px; }
+    .featured-band .section-title { color:#fff; }
+    .featured-band .section-copy { color:rgba(255,255,255,.72); }
+    .topic-list { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; }
+    .topic { min-height:120px; padding:18px; border:1px solid var(--line); border-radius:8px; background:rgba(255,255,255,.76); }
+    .topic strong { display:block; margin-bottom:8px; font-size:17px; }
+    .topic span { color:var(--muted); font-size:14px; }
+    .article-hero { padding:70px 0 34px; }
+    .article-hero h1 { max-width:900px; font-size:clamp(42px, 6.4vw, 86px); }
+    .article-meta { display:flex; flex-wrap:wrap; gap:10px 14px; margin:22px 0 0; color:var(--amber-dark); font-weight:800; font-size:13px; text-transform:uppercase; }
+    .article-layout { display:grid; grid-template-columns:minmax(0, 760px) minmax(260px, 340px); gap:42px; align-items:start; }
+    .article-cover { margin:0 0 34px; overflow:hidden; border-radius:8px; border:1px solid var(--line); }
+    .article-cover img { width:100%; aspect-ratio:16 / 9; object-fit:cover; }
+    .article-body { font-size:19px; color:#2c2a26; }
+    .article-body h2 { margin:42px 0 14px; font-size:34px; line-height:1.08; }
+    .article-body p, .article-body li { color:var(--muted); }
+    .article-body ul { padding-left:22px; }
+    .side-card { position:sticky; top:96px; padding:24px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+    .side-card h3 { margin-bottom:12px; font-size:24px; line-height:1.08; }
+    .side-card p { color:var(--muted); margin:0 0 18px; }
+    .cta-band { padding:64px 0; background:#fff; border-top:1px solid var(--line); }
+    .cta-box { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:24px; align-items:center; }
+    .cta-box h2 { font-size:clamp(34px, 4vw, 58px); }
+    .cta-box p { margin:12px 0 0; color:var(--muted); font-size:18px; }
+    footer { padding:30px 0; color:var(--muted); border-top:1px solid var(--line); }
+    .footer-row { display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; font-size:14px; }
+    @media (max-width:900px) { .section-head,.featured-layout,.cta-box,.article-layout { grid-template-columns:1fr; } .blog-grid { grid-template-columns:minmax(0, 390px); } .topic-list { grid-template-columns:repeat(2,minmax(0,1fr)); } .nav { align-items:flex-start; flex-direction:column; padding:16px 0; } .nav-links { width:100%; overflow-x:auto; padding-bottom:4px; } .side-card { position:static; } }
+    @media (max-width:620px) { .topbar { display:none; } .brand-logo { width:146px; } .nav-links { gap:16px; font-size:13px; } .nav-links .btn { min-height:42px; padding:0 16px; } .hero { min-height:500px; } .hero-content { padding:70px 0 52px; } .hero p { font-size:17px; } .blog-grid,.topic-list { grid-template-columns:1fr; } section { padding:56px 0; } .post-card h3 { font-size:22px; } .article-body { font-size:17px; } }
+</style>
+</head>
+<body>
+  <div class="topbar"><span><strong>Blumenau/SC</strong> | Blog da assist&ecirc;ncia t&eacute;cnica QualitecBLU</span><a href="tel:+554733239300">(47) 3323-9300 - op&ccedil;&atilde;o 2</a></div>
+  <header><div class="container nav"><a href="../" aria-label="QualitecBLU"><img class="brand-logo" src="../Qualitec LOGO (002).jpeg" alt="QualitecBLU"></a><nav class="nav-links" aria-label="Menu do blog"><a href="../">In&iacute;cio</a><a class="is-active" href="./">Blog</a><a href="../#marcas">Marcas</a><a href="../#contato">Contato</a><a class="btn" href="https://wa.me/554799512021?text=Ol%C3%A1,%20vim%20pelo%20blog%20da%20QualitecBLU%20e%20quero%20falar%20com%20o%20atendimento." target="_blank" rel="noopener">Fale com atendimento</a></nav></div></header>
+
+  <main>
+    <section class="hero" id="inicio"><div class="container hero-content"><p class="eyebrow">Blog QualitecBLU</p><h1>Dicas e orienta&ccedil;&otilde;es para manter sua <em>m&aacute;quina em dia.</em></h1><p>Conte&uacute;dos simples e pr&aacute;ticos sobre assist&ecirc;ncia t&eacute;cnica, pe&ccedil;as originais, marcas autorizadas e cuidados que ajudam voc&ecirc; a usar melhor seus equipamentos.</p></div></section>
+    <section id="artigos"><div class="container"><div class="section-head"><div><p class="eyebrow">Artigos</p><h2 class="section-title">Guias pr&aacute;ticos para quem usa <em>m&aacute;quinas.</em></h2></div><p class="section-copy">Conte&uacute;dos feitos para explicar processos, evitar confus&otilde;es e ajudar voc&ecirc; a decidir quando procurar atendimento autorizado. Toda quarta-feira teremos um novo artigo no blog.</p></div><div class="blog-grid">
+      <a class="post-card" href="/blog/conheca-a-qualitecblu-assistencia-tecnica-em-blumenau"><div class="post-media"><img src="../assets/qualitec-atendimento.webp" alt="Atendimento da QualitecBLU"></div><div class="post-body"><div class="post-meta"><span>Institucional</span><span>22/05/2026</span><span>5 min</span></div><h3>Conhe&ccedil;a a QualitecBLU: assist&ecirc;ncia t&eacute;cnica autorizada em Blumenau</h3><p>Saiba quem somos, onde estamos, quais marcas atendemos e como nossa estrutura ajuda clientes, empresas e profissionais.</p></div></a>
+    </div></div></section>
+  </main>
+  <footer><div class="container footer-row"><span>&copy; 2026 QualitecBLU. Todos os direitos reservados.</span><span>Assist&ecirc;ncia t&eacute;cnica autorizada em Blumenau.</span></div></footer>
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
+
